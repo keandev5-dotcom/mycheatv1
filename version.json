@@ -1,0 +1,10 @@
+﻿{
+    "latestLoaderVersion":  "1.0.0",
+    "mainVersion":  "1.0.0",
+    "mainScriptUrl":  "https://raw.githubusercontent.com/YOURNAME/YOURREPO/main/dist/universal.lua",
+    "downloadUrl":  "https://github.com/YOURNAME/YOURREPO/releases/latest",
+    "sha256":  "f0a35566e897efb7c57db4b9e9585260c2fcf06607139d53401dfb975787f020",
+    "size":  75530,
+    "updated":  "2026-12-11T06:55:10.2088859+08:00",
+    "changelog":  "Initial loader release"
+}
